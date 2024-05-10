@@ -1,5 +1,6 @@
 # ¿Qué es Ollama?
 OLLAMA (Open-source Library for AI Models and Applications) permite acceder a una amplia variedad de modelos y lenguajes de IA de código abierto de manera offline.
+
 Ollama es una biblioteca de modelos de lenguaje de código abierto que se pueden ejecutar localmente. Ollama utiliza Docker para empaquetar los modelos y sus dependencias en un contenedor que se puede ejecutar en cualquier lugar.
 
 [Github de Ollama](https://github.com/ollama/ollama?tab=readme-ov-file)
